@@ -47,7 +47,7 @@ I ran the production build successfully with `npm run build`. I also verified th
 
 ## Time spent
 
-2hrs
+4hrs
 
 ## Optional AI disclosure
 
